@@ -1,24 +1,15 @@
 ## Hi there 👋, I'm Marija
 
-- 🔭 I'm building stuff on Blockchain
-- 📫 **mijailovicmarija@hotmail.com**
+Web3 software engineer focused on developer tooling: building debuggers and CLI tools. Mostly writing Rust.
 
-<p align="center">
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=marijamijailovic&theme=dark&show_icons=true&count_private=true&hide_border=true" />
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marijamijailovic&layout=compact&langs_count=6&theme=dark&hide_border=true" />
-</p>
+- 🔭 Currently building: [Walnut](https://github.com/walnuthq/walnut) @ [walnuthq](https://github.com/walnuthq)
+- 🛠️ Main stack: Rust, TypeScript, Java
+- 💬 Ask me about: transaction debugging, dev tooling
 
-<!--
-**marijamijailovic/marijamijailovic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📌 Featured projects
+- **[Walnut](https://github.com/walnuthq/walnut)**: web-based transaction debugger and simulator for the EVM. Open source and self-hostable.
+- **[Zicket](https://github.com/marijamijailovic/Zicket)**: Solidity smart contracts with Polygon ID integration
+- **[polkadot-sdk-template-pallet-contracts](https://github.com/marijamijailovic/polkadot-sdk-template-pallet-contracts)**: Polkadot SDK template with the contracts pallet, in Rust
 
-Here are some ideas to get you started:
-
-- 🔭 I'm building stuff on Blockchain
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Reach me
+[mijailovicmarija@hotmail.com](mailto:mijailovicmarija@hotmail.com)
